@@ -10,6 +10,7 @@ Welcome to the **Assignment Three** GitHub repository! This project is all about
 - [Usage](#-usage)
 - [Features](#-features)
 - [Contributing](#-contributing)
+- [Credits](#-credits)
 - [License](#-license)
 
 ---
@@ -59,6 +60,15 @@ Follow these simple steps:
 
 Read more in our Contribution Guidelines.
 
+🙌 **Credits**
+
+Big shoutout to the following for making this project possible:
+
+	•	[Jasmine Henderson] (https://github.com/jas-Henderson) - Project Owner & Developer 🧑‍💻
+	•	[Lucy] - Idea Inspiration 🌟
+	•	[Michael Lewis - Dakuma] (https://github.com/dakuma) - Testing & Feedback 🧪
+	•	Open Source Community - Libraries, tools, and support 🎉
+  
 📜 **License**
 
 This project is licensed under the [Appachie 2.0 License] (https://www.apache.org/licenses/LICENSE-2.0). See the LICENSE for more information.
