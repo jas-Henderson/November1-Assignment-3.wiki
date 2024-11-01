@@ -1,12 +1,13 @@
-# 🎉 Welcome to [November1-Assignment-3!] 🚀
+# 🎉 Welcome to [Assignment Three] 🚀
 
-Welcome to the **[November1-Assignment-3]** GitHub repository! This project is all about [a brief description of your project, e.g., building an awesome website, creating a fun app, etc.]. Get ready to dive in, explore, and contribute! 🤩
+Welcome to the **[Assignment Three]** GitHub repository! This project is all about [a brief description of your project, e.g., building an awesome website, creating a fun app, etc.]. Get ready to dive in, explore, and contribute! 🤩
 
 ---
 
 ## 📚 Table of Contents
 - [Project Overview](#-project-overview)
-- [Getting Started](#-getting-started)
+- [Installation](#-installation)
+- [Usage](#-usage)
 - [Features](#-features)
 - [Contributing](#-contributing)
 - [License](#-license)
@@ -22,12 +23,20 @@ Welcome to the **[November1-Assignment-3]** GitHub repository! This project is a
 
 Ready to jump in? Here's how:
 
+## 🛠️ Installation
+
+To get started with [Your Project Name], you'll need to follow these simple steps:
+
 1. **Clone the Repository**  
    ```bash
-   git clone https://github.com/jas-Henderson/November1-Assignment-3.wiki.git
- 2.	**Explore** 🕵️‍♂️🔍
+   git clone https://github.com/yourusername/yourrepository.git
+2. **Navigate to the Project Directory** 
+    ```bash
+   cd yourrepository
+3. **Install Dependencies**
+    ```bash
+   npm install 
 
-For more details, check out our Getting Started guide.
 
 🎁 **Features**
 
