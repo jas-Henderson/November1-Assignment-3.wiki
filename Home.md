@@ -26,7 +26,7 @@ Ready to jump in? Here's how:
 
 ## 🛠️ Installation
 
-To get started with [Your Project Name], you'll need to follow these simple steps:
+To get started with Assignment Three, you'll need to follow these simple steps:
 
 1. **Clone the Repository**  
    ```bash
@@ -38,8 +38,18 @@ To get started with [Your Project Name], you'll need to follow these simple step
     ```bash
    npm install 
 
+## ⚙️ Usage
 
-🎁 **Features**
+Here’s a quick rundown on how to use Assignment Three:
+1. **Run the Project** 
+    ```bash
+    npm start
+2. Explore the application
+Open your browser and go to http://localhost:3000 (or whatever port your project is configured to run on) to see the project in action! 🌐
+3. Make it your own
+Dive into the code, experiment with features, and customize as you like! This is your playground! 🎢
+
+## 🎁  Features
 
 Here are some of the exciting things you’ll find in this project:
 
@@ -49,7 +59,7 @@ Here are some of the exciting things you’ll find in this project:
 
 And there’s more to come! Stay tuned. 👀
 
-🤝 **Contributing**
+## 🤝 Contributing
 
 Want to help us make this project even better? We’d love that! 💖
 Follow these simple steps:
@@ -60,7 +70,7 @@ Follow these simple steps:
 
 Read more in our Contribution Guidelines.
 
-🙌 **Credits**
+## 🙌 Credits
 
 Big shoutout to the following for making this project possible:
 
@@ -68,8 +78,8 @@ Big shoutout to the following for making this project possible:
 	•	[Lucy] - Idea Inspiration 🌟
 	•	[Michael Lewis - Dakuma] (https://github.com/dakuma) - Testing & Feedback 🧪
 	•	Open Source Community - Libraries, tools, and support 🎉
-  
-📜 **License**
+
+## 📜 License
 
 This project is licensed under the [Appachie 2.0 License] (https://www.apache.org/licenses/LICENSE-2.0). See the LICENSE for more information.
 
